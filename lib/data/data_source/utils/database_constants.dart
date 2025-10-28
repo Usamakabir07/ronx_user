@@ -1,0 +1,37 @@
+class DatabaseConstants {
+  const DatabaseConstants._();
+  static const String message = "message";
+  static const String data = 'data';
+  static const String date = 'date_created';
+  static const String results = 'results';
+  static const String stats = 'stats';
+  static const String name = 'name';
+  static const String imageUrl = 'image_url';
+  static String getPokemonsUrl = 'https://pokeapi.co/api/v2';
+  static String pokemon = '/pokemon';
+  static String error = 'error';
+  static const String email = 'email';
+  static const String password = 'password';
+  static const String id = 'id';
+  static const String userId = 'user_id';
+  static const String firstName = 'first_name';
+  static const String lastName = 'last_name';
+  static const String country = 'country';
+  static const String address = 'address';
+  static const String phoneCode = 'phone_code';
+  static const String phone = 'phone';
+  static const String gender = 'gender';
+  static const String bio = 'bio';
+  static const String dob = 'dob';
+  static const String userProfile = 'user_profile';
+  static const String wallets = 'wallets';
+  static const String recipients = 'recipients';
+  static const String pictures = 'pictures';
+  static const String walletName = 'wallet_name';
+  static const String currency = 'currency';
+  static const String currencyName = 'currency_name';
+  static const String currencyCode = 'currency_code';
+  static const String ibanNumber = 'iban_number';
+  static const String status = 'status';
+  static const String totalBalance = 'total_balance';
+}

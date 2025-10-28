@@ -1,0 +1,265 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
+// ignore_for_file: type=lint
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
+
+part of 'get_user_profile_request.dart';
+
+// **************************************************************************
+// FreezedGenerator
+// **************************************************************************
+
+// dart format off
+T _$identity<T>(T value) => value;
+/// @nodoc
+mixin _$GetUserProfileRequest {
+
+@JsonKey(name: DatabaseConstants.userId) String get userId;
+/// Create a copy of GetUserProfileRequest
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$GetUserProfileRequestCopyWith<GetUserProfileRequest> get copyWith => _$GetUserProfileRequestCopyWithImpl<GetUserProfileRequest>(this as GetUserProfileRequest, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is GetUserProfileRequest&&(identical(other.userId, userId) || other.userId == userId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,userId);
+
+@override
+String toString() {
+  return 'GetUserProfileRequest(userId: $userId)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $GetUserProfileRequestCopyWith<$Res>  {
+  factory $GetUserProfileRequestCopyWith(GetUserProfileRequest value, $Res Function(GetUserProfileRequest) _then) = _$GetUserProfileRequestCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: DatabaseConstants.userId) String userId
+});
+
+
+
+
+}
+/// @nodoc
+class _$GetUserProfileRequestCopyWithImpl<$Res>
+    implements $GetUserProfileRequestCopyWith<$Res> {
+  _$GetUserProfileRequestCopyWithImpl(this._self, this._then);
+
+  final GetUserProfileRequest _self;
+  final $Res Function(GetUserProfileRequest) _then;
+
+/// Create a copy of GetUserProfileRequest
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? userId = null,}) {
+  return _then(_self.copyWith(
+userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [GetUserProfileRequest].
+extension GetUserProfileRequestPatterns on GetUserProfileRequest {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _GetUserProfileRequest value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _GetUserProfileRequest() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _GetUserProfileRequest value)  $default,){
+final _that = this;
+switch (_that) {
+case _GetUserProfileRequest():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _GetUserProfileRequest value)?  $default,){
+final _that = this;
+switch (_that) {
+case _GetUserProfileRequest() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: DatabaseConstants.userId)  String userId)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _GetUserProfileRequest() when $default != null:
+return $default(_that.userId);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: DatabaseConstants.userId)  String userId)  $default,) {final _that = this;
+switch (_that) {
+case _GetUserProfileRequest():
+return $default(_that.userId);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: DatabaseConstants.userId)  String userId)?  $default,) {final _that = this;
+switch (_that) {
+case _GetUserProfileRequest() when $default != null:
+return $default(_that.userId);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+
+
+class _GetUserProfileRequest implements GetUserProfileRequest {
+  const _GetUserProfileRequest({@JsonKey(name: DatabaseConstants.userId) required this.userId});
+  
+
+@override@JsonKey(name: DatabaseConstants.userId) final  String userId;
+
+/// Create a copy of GetUserProfileRequest
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$GetUserProfileRequestCopyWith<_GetUserProfileRequest> get copyWith => __$GetUserProfileRequestCopyWithImpl<_GetUserProfileRequest>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _GetUserProfileRequest&&(identical(other.userId, userId) || other.userId == userId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,userId);
+
+@override
+String toString() {
+  return 'GetUserProfileRequest(userId: $userId)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$GetUserProfileRequestCopyWith<$Res> implements $GetUserProfileRequestCopyWith<$Res> {
+  factory _$GetUserProfileRequestCopyWith(_GetUserProfileRequest value, $Res Function(_GetUserProfileRequest) _then) = __$GetUserProfileRequestCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: DatabaseConstants.userId) String userId
+});
+
+
+
+
+}
+/// @nodoc
+class __$GetUserProfileRequestCopyWithImpl<$Res>
+    implements _$GetUserProfileRequestCopyWith<$Res> {
+  __$GetUserProfileRequestCopyWithImpl(this._self, this._then);
+
+  final _GetUserProfileRequest _self;
+  final $Res Function(_GetUserProfileRequest) _then;
+
+/// Create a copy of GetUserProfileRequest
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? userId = null,}) {
+  return _then(_GetUserProfileRequest(
+userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on
